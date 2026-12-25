@@ -24,10 +24,20 @@ class Profile(unittest.TestCase):
         self.assertEqual(text.count("<details>"), 2)
         for path in set(re.findall(r'(assets/[\w.-]+\.svg)', text)):
             ET.parse(path)
-        for name, n in [("technologies", 37), ("additional", 16)]:
+        self.assertIn("Additional technologies · 19 tools and integrations", text)
+        for name, n in [("technologies", 42), ("additional", 19)]:
+            expected_labels = None
             for variant in render.VARIANTS:
                 svg = ET.parse(f"assets/{name}-{variant}.svg")
                 self.assertEqual(len(svg.findall("./{*}g")), n)
+                labels = [t.text for t in svg.findall("./{*}text[@text-anchor='middle']")]
+                self.assertEqual(len(set(labels)), n)
+                if expected_labels is None:
+                    expected_labels = labels
+                else:
+                    self.assertEqual(labels, expected_labels)
+                size = "34" if variant == "mobile" else "30"
+                self.assertEqual([i.get("width") for i in svg.findall("./{*}g/{*}svg")], [size] * n)
 
     def test_github_fixed_theme_keeps_phone_art_narrow(self):
         # GitHub can replace a color-scheme query with an unconditional match.

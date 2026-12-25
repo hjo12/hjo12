@@ -59,16 +59,16 @@ Technologies, frameworks and tools I’ve worked with across professional and op
 <picture>
   <source media="(max-width: 560px)" srcset="assets/technologies-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/technologies-dark.svg">
-  <img width="880" src="assets/technologies-light.svg" alt="Languages: TypeScript, C#, Kotlin, Swift, JavaScript, Python, Go, C++, PowerShell, Bash · Web &amp; backend: Node.js, Express, React, Vite, MUI, HTML, CSS, Three.js · Apps &amp; devices: .NET, WinUI/UWP, Android, Jetpack Compose, SwiftUI, Gradle, Arduino · Data &amp; storage: PostgreSQL, SQLite, Redis, Neo4j, Amazon S3 · Cloud &amp; deployment: Docker, Kubernetes, Helm, Terraform, Azure, AWS, Linux">
+  <img width="880" src="assets/technologies-light.svg" alt="Languages: TypeScript, C#, Kotlin, Swift, JavaScript, Python, Go, C++, PowerShell, Bash · Web &amp; backend: Node.js, Express, React, Vite, MUI, HTML, CSS, Three.js, BullMQ, OpenAPI · Apps &amp; devices: .NET, WinUI/UWP, Android, Jetpack Compose, SwiftUI, Gradle, Arduino · Data &amp; storage: PostgreSQL, SQLite, Redis, Neo4j, Amazon S3, Entity Framework Core, pgvector · Cloud &amp; deployment: Docker, Kubernetes, Helm, Terraform, Azure, AWS, Linux, Docker Compose">
 </picture>
 
 <details>
-<summary>Additional technologies · 16 tools and integrations</summary>
+<summary>Additional technologies · 19 tools and integrations</summary>
 
 <picture>
   <source media="(max-width: 560px)" srcset="assets/additional-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/additional-dark.svg">
-  <img width="880" src="assets/additional-light.svg" alt="AI &amp; realtime: OpenAI, Anthropic, Gemini, MCP, WebRTC, MQTT · Messaging APIs: Discord, Slack, Telegram, X · Testing &amp; delivery: GitHub Actions, Jest, Vitest, ESLint, OpenTelemetry, SonarQube">
+  <img width="880" src="assets/additional-light.svg" alt="AI &amp; realtime: OpenAI, Anthropic, Gemini, MCP, WebRTC, MQTT, WebSockets, LiveKit · Messaging APIs: Discord, Slack, Telegram, X · Testing &amp; delivery: GitHub Actions, Jest, Vitest, ESLint, OpenTelemetry, SonarQube, Git">
 </picture>
 
 </details>

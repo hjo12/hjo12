@@ -49,7 +49,7 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 
 </details>
 
-<sub>Public repos from hjo12, GAIA and Kanban Tasker</sub> · <sub>Includes archived projects and collaborators’ code</sub> · <sub>Excludes forks</sub>
+Across public repositories maintained by [hjo12](https://github.com/hjo12), [GAIA Framework](https://github.com/gaia-framework) and [Kanban Tasker](https://github.com/kanban-tasker).
 <!-- portfolio:end -->
 
 ## Technologies

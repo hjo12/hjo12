@@ -56,11 +56,27 @@ class Profile(unittest.TestCase):
         self.assertNotIn("more", text)
         self.assertEqual(render.compact(30000), "30,000")
 
+    def test_new_languages(self):
+        counts = {"Rust": 600, "F#": 150, "Objective-C": 110, "Scala": 100,
+                  "Dart": 30, "Vuejs Component": 10}
+        files = render.render({"repos": 3, "counts": counts}, TEMPLATE)
+        text = files["README.md"]
+        self.assertIn("View all 6 languages and formats", text)
+        self.assertIn("| Rust | 600 | 60.00% |", text)
+        self.assertIn("| Vuejs Component | 10 | 1.00% |", text)
+        self.assertIn("2 more 4.0%", text)
+        for variant in render.VARIANTS:
+            root = ET.fromstring(files[f"assets/overview-{variant}.svg"])
+            self.assertEqual(len({c.get("fill") for c in root.findall("./{*}circle")}), 5)
+            self.assertIn("Rust", "".join(root.itertext()))
+        for owner in ("hjo12", "gaia-framework", "kanban-tasker"):
+            self.assertIn(f"](https://github.com/{owner})", text)
+
     def test_reject_unsafe_updates(self):
         for bad in (TEMPLATE * 2, render.END + render.START, "", render.START):
             with self.assertRaises(ValueError):
                 render.render(SAMPLE, bad)
-        for counts in ({}, {"Swift": -1}, {"C": True}, {"new": 1}):
+        for counts in ({}, {"Swift": -1}, {"C": True}, {"bad|row": 1}, {"<img>": 1}, {"Rust\n": 1}, {"": 1}):
             with self.assertRaises(ValueError):
                 render.render(dict(SAMPLE, counts=counts), TEMPLATE)
         with self.assertRaises(ValueError):

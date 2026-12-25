@@ -8,7 +8,11 @@ from xml.etree import ElementTree
 
 START = "<!-- portfolio:begin -->"
 END = "<!-- portfolio:end -->"
-LABELS = set("TypeScript|Kotlin|C#|Swift|CSS|XAML|HTML|JavaScript|C++|Python|PowerShell|Go|HCL|Shell|Arduino|Dockerfile|C|PHP|DOS Batch|Protocol Buffers|SQL|Java|Gradle".split("|"))
+# Accept cloc names without allowing markup or table delimiters into the README.
+LANGUAGE = re.compile(r"[A-Za-z0-9][A-Za-z0-9 +.#/()-]{0,63}")
+FOOTER = ("Across public repositories maintained by [hjo12](https://github.com/hjo12), "
+          "[GAIA Framework](https://github.com/gaia-framework) and "
+          "[Kanban Tasker](https://github.com/kanban-tasker).")
 PALETTE = ["#478ee8", "#a78bfa", "#35c8ae", "#ff885e", "#eac650", "#e879a8"]
 FIXED = dict(zip(("TypeScript", "Kotlin", "C#", "Swift"), PALETTE))
 # GitHub rewrites each prefers-color-scheme source when the viewer picks
@@ -40,8 +44,10 @@ def validate(report):
     if set(report) != {"repos", "counts"} or type(report["repos"]) is not int or not 0 < report["repos"] < 10000:
         raise ValueError("Invalid repository total")
     counts = report["counts"]
-    if not isinstance(counts, dict) or not counts or set(counts) - LABELS:
-        raise ValueError("Empty results or new language. Review the counting policy.")
+    if not isinstance(counts, dict) or not counts:
+        raise ValueError("Missing source counts")
+    if any(not isinstance(k, str) or k != k.strip() or not LANGUAGE.fullmatch(k) for k in counts):
+        raise ValueError("Invalid language label")
     if any(type(v) is not int or not 0 < v < 1_000_000_000 for v in counts.values()):
         raise ValueError("Invalid line counts")
 
@@ -117,8 +123,7 @@ def render(report, readme):
     for name, n in rows:
         percent = "&lt;0.01%" if n/total < .0001 else f"{n/total:.2%}"
         block.append(f"| {name} | {n:,} | {percent} |")
-    block.extend([f"| **Total** | **{total:,}** | **100%** |", "", "</details>", "",
-                  "<sub>Public repos from hjo12, GAIA and Kanban Tasker</sub> · <sub>Includes archived projects and collaborators’ code</sub> · <sub>Excludes forks</sub>"])
+    block.extend([f"| **Total** | **{total:,}** | **100%** |", "", "</details>", "", FOOTER])
     result = {"README.md": before + START + "\n" + "\n".join(block) + "\n" + END + after}
     for variant in VARIANTS:
         svg = chart(variant, metrics, items)

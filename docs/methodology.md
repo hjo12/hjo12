@@ -4,6 +4,8 @@ The overview describes public, non-fork repositories owned by hjo12, gaia-framew
 
 For each default branch commit, the collector downloads the public GitHub archive and runs cloc 2.06 with --by-file, --json and --skip-uniqueness. It counts code lines, excluding blanks and comments. The filters in config.toml and scripts/collect.py omit common dependency and generated paths, bundled viewer and audio scripts, documentation, metadata and non-source formats. These conventions can miss unmarked third-party or generated code. C/C++ headers are grouped with C++, Kotlin Gradle files with Kotlin and Arduino sketches with Arduino. The language count includes styles, markup and build formats.
 
+Each refresh automatically includes new languages recognized by the pinned version of cloc that pass the source filters. The renderer checks labels for safe formatting, ranks the four largest categories and assigns chart colors. No language list needs updating. Files that cloc cannot recognize require a tool update or language definition.
+
 Percentages use the exact line total. Rounding can cause small differences in displayed shares. The bar shows four leading categories and their combined remainder. Expand the table for exact counts. The technology panels are curated independently.
 
 ## Updating
@@ -20,4 +22,4 @@ python3 -m scripts.render
 git diff
 ```
 
-The API uses GITHUB_TOKEN when available. Public requests also work within anonymous rate limits. Cache files stay under .cache. Review unfamiliar language labels in scripts/render.py, unusually large drops, failed downloads or missing markers before retrying. The last published counts remain visible on failure. GitHub may disable schedules after 60 days of inactivity. Re-enable the workflow from Actions if needed.
+The API uses GITHUB_TOKEN when available. Public requests also work within anonymous rate limits. Cache files stay under .cache. Review invalid label errors, unusually large drops, failed downloads or missing markers before retrying. The last published counts remain visible on failure. GitHub may disable schedules after 60 days of inactivity. Re-enable the workflow from Actions if needed.

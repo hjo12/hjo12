@@ -11,9 +11,18 @@ END = "<!-- portfolio:end -->"
 LABELS = set("TypeScript|Kotlin|C#|Swift|CSS|XAML|HTML|JavaScript|C++|Python|PowerShell|Go|HCL|Shell|Arduino|Dockerfile|C|PHP|DOS Batch|Protocol Buffers|SQL|Java|Gradle".split("|"))
 PALETTE = ["#478ee8", "#a78bfa", "#35c8ae", "#ff885e", "#eac650", "#e879a8"]
 FIXED = dict(zip(("TypeScript", "Kotlin", "C#", "Swift"), PALETTE))
-VARIANTS = {"mobile-dark": "(max-width: 760px) and (prefers-color-scheme: dark)",
-            "mobile-light": "(max-width: 760px)", "dark": "(prefers-color-scheme: dark)",
+# GitHub rewrites each prefers-color-scheme source when the viewer picks
+# a fixed theme. A combined viewport/theme rule would lose its width guard.
+VARIANTS = {"mobile": "(max-width: 560px)", "dark": "(prefers-color-scheme: dark)",
             "light": None}
+
+
+def mobile_style():
+    """Keep foreground/background paired even when device and site themes differ."""
+    return ('<style>svg{background:#fff}'
+            '@media (prefers-color-scheme:dark){svg{background:#0d1117}'
+            'svg > text{fill:#f0f6fc}svg > text[fill="#59636e"]{fill:#a5afbc}'
+            'svg > path[stroke="#d1d9e0"]{stroke:#30363d}}</style>')
 
 
 def picture(name, alt):
@@ -23,7 +32,7 @@ def picture(name, alt):
         if media:
             lines.append(f'  <source media="{media}" srcset="{path}">')
         else:
-            lines.append(f'  <img width="100%" src="{path}" alt="{escape(alt)}">')
+            lines.append(f'  <img width="880" src="{path}" alt="{escape(alt)}">')
     return "\n".join(lines + ["</picture>"])
 
 
@@ -54,27 +63,27 @@ def legend(rows):
 
 
 def chart(variant, metrics, items):
-    mobile = variant.startswith("mobile")
-    dark = variant.endswith("dark")
+    mobile = variant == "mobile"
+    dark = variant == "dark"
     w = 352 if mobile else 880
     fg, muted, rule = ("#f0f6fc", "#a5afbc", "#30363d") if dark else ("#1f2328", "#59636e", "#d1d9e0")
-    out = []
+    out = [mobile_style()] if mobile else []
     for i, (value, label) in enumerate(metrics):
         x = w * (i + .5) / 3
         if i:
-            out.append(f'<path d="M{w*i/3} 5v{42 if mobile else 55}" stroke="{rule}"/>')
-        out.append(f'<text x="{x}" y="{23 if mobile else 29}" fill="{fg}" font-size="{20 if mobile else 29}" text-anchor="middle" font-weight="bold">{value}</text>')
-        out.append(f'<text x="{x}" y="{43 if mobile else 53}" fill="{muted}" font-size="{11 if mobile else 14}" text-anchor="middle">{escape(label)}</text>')
+            out.append(f'<path d="M{w*i/3} 5v{42 if mobile else 46}" stroke="{rule}"/>')
+        out.append(f'<text x="{x}" y="{23 if mobile else 25}" fill="{fg}" font-size="{20 if mobile else 26}" text-anchor="middle" font-weight="bold">{value}</text>')
+        out.append(f'<text x="{x}" y="{43 if mobile else 47}" fill="{muted}" font-size="{11 if mobile else 14}" text-anchor="middle">{escape(label)}</text>')
     total = sum(n for _, n, _ in items)
-    y = 65 if mobile else 79
-    out.append(f'<clipPath id="bar"><rect y="{y}" width="{w}" height="10" rx="5"/></clipPath>')
+    y = 65 if mobile else 66
+    out.append(f'<clipPath id="bar"><rect y="{y}" width="{w}" height="9" rx="4.5"/></clipPath>')
     x = 0
     for _, n, color in items:
         width = (w - 2 * (len(items)-1)) * n / total
         out.append(f'<rect clip-path="url(#bar)" x="{x:.3f}" y="{y}" width="{width:.3f}" height="10" fill="{color}"/>')
         x += width + 2
     x = 0
-    y += 33
+    y += 30
     for name, n, color in items:
         label = f"{name}  {n/total:.1%}"
         span = 22 + sum(4 if c in " il.1" else 8 for c in label)

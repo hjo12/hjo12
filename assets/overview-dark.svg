@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 126" font-family="Arial,sans-serif">
-<text x="146.66666666666666" y="29" fill="#f0f6fc" font-size="29" text-anchor="middle" font-weight="bold">1.6M</text>
-<text x="146.66666666666666" y="53" fill="#a5afbc" font-size="14" text-anchor="middle">Source lines</text>
-<path d="M293.3333333333333 5v55" stroke="#30363d"/>
-<text x="440.0" y="29" fill="#f0f6fc" font-size="29" text-anchor="middle" font-weight="bold">23</text>
-<text x="440.0" y="53" fill="#a5afbc" font-size="14" text-anchor="middle">Languages &amp; formats</text>
-<path d="M586.6666666666666 5v55" stroke="#30363d"/>
-<text x="733.3333333333334" y="29" fill="#f0f6fc" font-size="29" text-anchor="middle" font-weight="bold">27</text>
-<text x="733.3333333333334" y="53" fill="#a5afbc" font-size="14" text-anchor="middle">Repos with code</text>
-<clipPath id="bar"><rect y="79" width="880" height="10" rx="5"/></clipPath>
-<rect clip-path="url(#bar)" x="0.000" y="79" width="534.144" height="10" fill="#478ee8"/>
-<rect clip-path="url(#bar)" x="536.144" y="79" width="100.819" height="10" fill="#a78bfa"/>
-<rect clip-path="url(#bar)" x="638.963" y="79" width="99.262" height="10" fill="#35c8ae"/>
-<rect clip-path="url(#bar)" x="740.225" y="79" width="74.439" height="10" fill="#ff885e"/>
-<rect clip-path="url(#bar)" x="816.663" y="79" width="63.337" height="10" fill="#8896aa"/>
-<circle cx="5" cy="107" r="5" fill="#478ee8"/>
-<text x="16" y="112" fill="#f0f6fc" font-size="14">TypeScript  61.3%</text>
-<circle cx="163" cy="107" r="5" fill="#a78bfa"/>
-<text x="174" y="112" fill="#f0f6fc" font-size="14">Kotlin  11.6%</text>
-<circle cx="281" cy="107" r="5" fill="#35c8ae"/>
-<text x="292" y="112" fill="#f0f6fc" font-size="14">C#  11.4%</text>
-<circle cx="375" cy="107" r="5" fill="#ff885e"/>
-<text x="386" y="112" fill="#f0f6fc" font-size="14">Swift  8.5%</text>
-<circle cx="489" cy="107" r="5" fill="#8896aa"/>
-<text x="500" y="112" fill="#f0f6fc" font-size="14">19 more  7.3%</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 110" font-family="Arial,sans-serif">
+<text x="146.66666666666666" y="25" fill="#f0f6fc" font-size="26" text-anchor="middle" font-weight="bold">1.6M</text>
+<text x="146.66666666666666" y="47" fill="#a5afbc" font-size="14" text-anchor="middle">Source lines</text>
+<path d="M293.3333333333333 5v46" stroke="#30363d"/>
+<text x="440.0" y="25" fill="#f0f6fc" font-size="26" text-anchor="middle" font-weight="bold">23</text>
+<text x="440.0" y="47" fill="#a5afbc" font-size="14" text-anchor="middle">Languages &amp; formats</text>
+<path d="M586.6666666666666 5v46" stroke="#30363d"/>
+<text x="733.3333333333334" y="25" fill="#f0f6fc" font-size="26" text-anchor="middle" font-weight="bold">27</text>
+<text x="733.3333333333334" y="47" fill="#a5afbc" font-size="14" text-anchor="middle">Repos with code</text>
+<clipPath id="bar"><rect y="66" width="880" height="9" rx="4.5"/></clipPath>
+<rect clip-path="url(#bar)" x="0.000" y="66" width="534.144" height="10" fill="#478ee8"/>
+<rect clip-path="url(#bar)" x="536.144" y="66" width="100.819" height="10" fill="#a78bfa"/>
+<rect clip-path="url(#bar)" x="638.963" y="66" width="99.262" height="10" fill="#35c8ae"/>
+<rect clip-path="url(#bar)" x="740.225" y="66" width="74.439" height="10" fill="#ff885e"/>
+<rect clip-path="url(#bar)" x="816.663" y="66" width="63.337" height="10" fill="#8896aa"/>
+<circle cx="5" cy="91" r="5" fill="#478ee8"/>
+<text x="16" y="96" fill="#f0f6fc" font-size="14">TypeScript  61.3%</text>
+<circle cx="163" cy="91" r="5" fill="#a78bfa"/>
+<text x="174" y="96" fill="#f0f6fc" font-size="14">Kotlin  11.6%</text>
+<circle cx="281" cy="91" r="5" fill="#35c8ae"/>
+<text x="292" y="96" fill="#f0f6fc" font-size="14">C#  11.4%</text>
+<circle cx="375" cy="91" r="5" fill="#ff885e"/>
+<text x="386" y="96" fill="#f0f6fc" font-size="14">Swift  8.5%</text>
+<circle cx="489" cy="91" r="5" fill="#8896aa"/>
+<text x="500" y="96" fill="#f0f6fc" font-size="14">19 more  7.3%</text>
 </svg>

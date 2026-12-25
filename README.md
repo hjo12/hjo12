@@ -12,10 +12,9 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 ## Engineering overview
 
 <picture>
-  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/overview-mobile-dark.svg">
-  <source media="(max-width: 760px)" srcset="assets/overview-mobile-light.svg">
+  <source media="(max-width: 560px)" srcset="assets/overview-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img width="100%" src="assets/overview-light.svg" alt="1.6M Source lines · 23 Languages &amp; formats · 27 Repos with code · TypeScript 61.3% · Kotlin 11.6% · C# 11.4% · Swift 8.5% · 19 more 7.3%">
+  <img width="880" src="assets/overview-light.svg" alt="1.6M Source lines · 23 Languages &amp; formats · 27 Repos with code · TypeScript 61.3% · Kotlin 11.6% · C# 11.4% · Swift 8.5% · 19 more 7.3%">
 </picture>
 
 <details>
@@ -58,20 +57,18 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 Technologies, frameworks and tools I’ve worked with across professional and open-source projects.
 
 <picture>
-  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/technologies-mobile-dark.svg">
-  <source media="(max-width: 760px)" srcset="assets/technologies-mobile-light.svg">
+  <source media="(max-width: 560px)" srcset="assets/technologies-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/technologies-dark.svg">
-  <img width="100%" src="assets/technologies-light.svg" alt="Languages: TypeScript, C#, Kotlin, Swift, JavaScript, Python, Go, C++, PowerShell, Bash · Web &amp; backend: Node.js, Express, React, Vite, MUI, HTML, CSS, Three.js · Apps &amp; devices: .NET, WinUI/UWP, Android, Jetpack Compose, SwiftUI, Gradle, Arduino · Data &amp; storage: PostgreSQL, SQLite, Redis, Neo4j, Amazon S3 · Cloud &amp; deployment: Docker, Kubernetes, Helm, Terraform, Azure, AWS, Linux">
+  <img width="880" src="assets/technologies-light.svg" alt="Languages: TypeScript, C#, Kotlin, Swift, JavaScript, Python, Go, C++, PowerShell, Bash · Web &amp; backend: Node.js, Express, React, Vite, MUI, HTML, CSS, Three.js · Apps &amp; devices: .NET, WinUI/UWP, Android, Jetpack Compose, SwiftUI, Gradle, Arduino · Data &amp; storage: PostgreSQL, SQLite, Redis, Neo4j, Amazon S3 · Cloud &amp; deployment: Docker, Kubernetes, Helm, Terraform, Azure, AWS, Linux">
 </picture>
 
 <details>
 <summary>Additional technologies · 16 tools and integrations</summary>
 
 <picture>
-  <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="assets/additional-mobile-dark.svg">
-  <source media="(max-width: 760px)" srcset="assets/additional-mobile-light.svg">
+  <source media="(max-width: 560px)" srcset="assets/additional-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/additional-dark.svg">
-  <img width="100%" src="assets/additional-light.svg" alt="AI &amp; realtime: OpenAI, Anthropic, Gemini, MCP, WebRTC, MQTT · Messaging APIs: Discord, Slack, Telegram, X · Testing &amp; delivery: GitHub Actions, Jest, Vitest, ESLint, OpenTelemetry, SonarQube">
+  <img width="880" src="assets/additional-light.svg" alt="AI &amp; realtime: OpenAI, Anthropic, Gemini, MCP, WebRTC, MQTT · Messaging APIs: Discord, Slack, Telegram, X · Testing &amp; delivery: GitHub Actions, Jest, Vitest, ESLint, OpenTelemetry, SonarQube">
 </picture>
 
 </details>

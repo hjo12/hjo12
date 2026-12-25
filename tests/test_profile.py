@@ -29,6 +29,16 @@ class Profile(unittest.TestCase):
                 svg = ET.parse(f"assets/{name}-{variant}.svg")
                 self.assertEqual(len(svg.findall("./{*}g")), n)
 
+    def test_github_fixed_theme_keeps_phone_art_narrow(self):
+        # GitHub can replace a color-scheme query with an unconditional match.
+        for sources in re.findall(r"<picture>(.*?)</picture>", Path("README.md").read_text(), re.S):
+            mobile, dark = re.findall(r'<source media="([^"]+)" srcset="([^"]+)">', sources)
+            self.assertEqual(mobile[0], "(max-width: 560px)")
+            self.assertTrue(mobile[1].endswith("-mobile.svg"))
+            self.assertEqual(dark[0], "(prefers-color-scheme: dark)")
+            self.assertEqual(ET.parse(dark[1]).getroot().get("viewBox").split()[2], "880")
+            self.assertIn('width="880"', sources)
+
     def test_small_shares_and_rounding(self):
         text = render.render(SAMPLE, TEMPLATE)["README.md"]
         for phrase in ("1.6M", "1,609,563", "&lt;0.01%", "before", "after"):

@@ -1,5 +1,5 @@
 user = "hjo12"
-organizations = ["gaia-framework"]
+organizations = ["gaia-framework", "kanban-tasker"]
 exclude = ["hjo12/hjo12"]
 # Include public archived projects. Forks and private repositories are always excluded.
 exclude_directories = ["node_modules", "vendor", "dist", "build", "coverage", "obj", ".venv", "generated", "_generated", ".git"]

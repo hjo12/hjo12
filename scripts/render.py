@@ -118,7 +118,7 @@ def render(report, readme):
         percent = "&lt;0.01%" if n/total < .0001 else f"{n/total:.2%}"
         block.append(f"| {name} | {n:,} | {percent} |")
     block.extend([f"| **Total** | **{total:,}** | **100%** |", "", "</details>", "",
-                  "<sub>Public hjo12 and GAIA repositories</sub> · <sub>Includes archived projects and collaborators’ code</sub> · <sub>Excludes forks</sub>"])
+                  "<sub>Public repos from hjo12, GAIA and Kanban Tasker</sub> · <sub>Includes archived projects and collaborators’ code</sub> · <sub>Excludes forks</sub>"])
     result = {"README.md": before + START + "\n" + "\n".join(block) + "\n" + END + after}
     for variant in VARIANTS:
         svg = chart(variant, metrics, items)

@@ -1,6 +1,6 @@
 # Public source counts
 
-The overview describes public, non-fork repositories owned by hjo12 and gaia-framework. It includes archived projects, collaborators’ contributions, tests and examples. It skips the profile repo and excludes private projects. Repositories with no qualifying source do not contribute to the repository count. Each checked-in copy counts, including code shared across projects.
+The overview describes public, non-fork repositories owned by hjo12, gaia-framework and kanban-tasker. The daily refresh discovers newly public repositories from all three owners. It includes archived projects, collaborators’ contributions, tests and examples. It skips the profile repo and excludes private projects. Repositories with no qualifying source do not contribute to the repository count. Each checked-in copy counts, including code shared across projects.
 
 For each default branch commit, the collector downloads the public GitHub archive and runs cloc 2.06 with --by-file, --json and --skip-uniqueness. It counts code lines, excluding blanks and comments. The filters in config.toml and scripts/collect.py omit common dependency and generated paths, bundled viewer and audio scripts, documentation, metadata and non-source formats. These conventions can miss unmarked third-party or generated code. C/C++ headers are grouped with C++, Kotlin Gradle files with Kotlin and Arduino sketches with Arduino. The language count includes styles, markup and build formats.
 

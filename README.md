@@ -49,7 +49,7 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 
 </details>
 
-<sub>Public hjo12 and GAIA repositories</sub> · <sub>Includes archived projects and collaborators’ code</sub> · <sub>Excludes forks</sub>
+<sub>Public repos from hjo12, GAIA and Kanban Tasker</sub> · <sub>Includes archived projects and collaborators’ code</sub> · <sub>Excludes forks</sub>
 <!-- portfolio:end -->
 
 ## Technologies

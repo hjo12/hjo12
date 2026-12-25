@@ -72,9 +72,14 @@ class Profile(unittest.TestCase):
         second = [dict(base, id=2, fork=True), dict(base, id=3, private=True),
                   dict(base, id=4, full_name="hjo12/hjo12"), dict(base, id=5)]
         gaia = dict(base, id=6, full_name="gaia-framework/example")
+        kanban = dict(base, id=7, full_name="kanban-tasker/kanban-tasker-uwp")
+        private = dict(kanban, id=8, full_name="kanban-tasker/private", private=True, visibility="private")
         sha = {"sha": "a"*40}
-        with patch.object(collect, "api", side_effect=[[base]*100, sha, second, sha, [gaia], sha]):
-            self.assertEqual([r[0] for r in collect.discover()], ["1", "5", "6"])
+        replies = [[base]*100, sha, second, sha, [gaia], sha, [kanban, private], sha]
+        with patch.object(collect, "api", side_effect=replies) as api:
+            self.assertEqual([r[0] for r in collect.discover()], ["1", "5", "6", "7"])
+            api.assert_any_call("orgs/kanban-tasker/repos?type=public&per_page=100&page=1")
+            self.assertFalse(any("/private/commits/" in call.args[0] for call in api.call_args_list))
 
     def test_archive(self):
         with tempfile.TemporaryDirectory() as tmp:

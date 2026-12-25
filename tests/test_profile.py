@@ -1,0 +1,75 @@
+from io import BytesIO
+from pathlib import Path
+import re
+import tarfile
+import tempfile
+import unittest
+from unittest.mock import patch
+from xml.etree import ElementTree as ET
+
+from scripts import collect, render
+
+SAMPLE = {"repos": 2, "counts": {"Swift": 1, "TypeScript": 1_609_562}}
+TEMPLATE = "before\n" + render.START + "\n" + render.END + "\nafter"
+
+
+class Profile(unittest.TestCase):
+    def test_snapshot(self):
+        text = Path("README.md").read_text()
+        rows = re.findall(r"^\| ([^|]+?) \| ([\d,]+) \| [^|]+% \|", text, re.M)
+        counts = {name: int(n.replace(",", "")) for name, n in rows}
+        repos = int(re.search(r"(\d+) Repos with code", text)[1])
+        for path, expected in render.render({"repos": repos, "counts": counts}, text).items():
+            self.assertEqual(Path(path).read_text(), expected, path)
+        self.assertEqual(text.count("<details>"), 2)
+        for path in set(re.findall(r'(assets/[\w.-]+\.svg)', text)):
+            ET.parse(path)
+        for name, n in [("technologies", 37), ("additional", 16)]:
+            for variant in render.VARIANTS:
+                svg = ET.parse(f"assets/{name}-{variant}.svg")
+                self.assertEqual(len(svg.findall("./{*}g")), n)
+
+    def test_small_shares_and_rounding(self):
+        text = render.render(SAMPLE, TEMPLATE)["README.md"]
+        for phrase in ("1.6M", "1,609,563", "&lt;0.01%", "before", "after"):
+            self.assertIn(phrase, text)
+        self.assertNotIn("more", text)
+        self.assertEqual(render.compact(30000), "30,000")
+
+    def test_reject_unsafe_updates(self):
+        for bad in (TEMPLATE * 2, render.END + render.START, "", render.START):
+            with self.assertRaises(ValueError):
+                render.render(SAMPLE, bad)
+        for counts in ({}, {"Swift": -1}, {"C": True}, {"new": 1}):
+            with self.assertRaises(ValueError):
+                render.render(dict(SAMPLE, counts=counts), TEMPLATE)
+        with self.assertRaises(ValueError):
+            render.render(dict(SAMPLE, counts={"Swift": 50}), Path("README.md").read_text())
+
+    def test_inventory(self):
+        base = dict(id=1, full_name="hjo12/test", visibility="public", private=False,
+                    fork=False, archived=True, disabled=False, default_branch="main")
+        second = [dict(base, id=2, fork=True), dict(base, id=3, private=True),
+                  dict(base, id=4, full_name="hjo12/hjo12"), dict(base, id=5)]
+        gaia = dict(base, id=6, full_name="gaia-framework/example")
+        sha = {"sha": "a"*40}
+        with patch.object(collect, "api", side_effect=[[base]*100, sha, second, sha, [gaia], sha]):
+            self.assertEqual([r[0] for r in collect.discover()], ["1", "5", "6"])
+
+    def test_archive(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = BytesIO()
+            with tarfile.open(fileobj=data, mode="w:gz", pax_headers={"comment": "abc"}) as t:
+                for name in ("repo/tool.ts", "repo/Vendor/skip.h", "../escape"):
+                    t.addfile(tarfile.TarInfo(name))
+            with self.assertRaises(ValueError):
+                collect.unpack(data.getvalue(), "abc", tmp)
+            self.assertTrue(Path(tmp, "repo/tool.ts").is_file())
+            self.assertFalse(Path(tmp, "repo/Vendor/skip.h").exists())
+
+    def test_failed_download(self):
+        with patch.object(collect, "build_opener") as opener, patch.object(collect.time, "sleep"):
+            opener.return_value.open.side_effect = TimeoutError
+            with self.assertRaises(TimeoutError):
+                collect.fetch("https://example.org/test")
+            self.assertEqual(opener.return_value.open.call_count, 4)

@@ -1,0 +1,70 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/refresh.yml
+      - scripts/**
+      - config.toml
+permissions:
+  contents: read
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main' && github.repository == 'hjo12/hjo12'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    outputs:
+      summary: ${{ steps.count.outputs.summary }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -v
+      - uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5
+        with:
+          path: .cache/counts.json
+          key: public-counts-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: public-counts-
+      - id: count
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 -m scripts.collect
+          python3 -m scripts.render --dry-run
+          echo "summary=$(cat .cache/summary.json)" >> "$GITHUB_OUTPUT"
+  publish:
+    needs: collect
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Render validated totals
+        env:
+          SUMMARY: ${{ needs.collect.outputs.summary }}
+        run: |
+          printf '%s' "$SUMMARY" > "$RUNNER_TEMP/summary.json"
+          python3 -m scripts.render "$RUNNER_TEMP/summary.json"
+          git add README.md assets/overview-*.svg
+          git diff --cached --check
+      - name: Publish changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --cached --quiet; then
+            echo "Profile is current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public source statistics"
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:main

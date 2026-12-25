@@ -5,22 +5,22 @@
 <text x="440.0" y="25" fill="#1f2328" font-size="26" text-anchor="middle" font-weight="bold">23</text>
 <text x="440.0" y="47" fill="#59636e" font-size="14" text-anchor="middle">Languages &amp; formats</text>
 <path d="M586.6666666666666 5v46" stroke="#d1d9e0"/>
-<text x="733.3333333333334" y="25" fill="#1f2328" font-size="26" text-anchor="middle" font-weight="bold">27</text>
+<text x="733.3333333333334" y="25" fill="#1f2328" font-size="26" text-anchor="middle" font-weight="bold">28</text>
 <text x="733.3333333333334" y="47" fill="#59636e" font-size="14" text-anchor="middle">Repos with code</text>
 <clipPath id="bar"><rect y="66" width="880" height="9" rx="4.5"/></clipPath>
-<rect clip-path="url(#bar)" x="0.000" y="66" width="534.144" height="10" fill="#478ee8"/>
-<rect clip-path="url(#bar)" x="536.144" y="66" width="100.819" height="10" fill="#a78bfa"/>
-<rect clip-path="url(#bar)" x="638.963" y="66" width="99.262" height="10" fill="#35c8ae"/>
-<rect clip-path="url(#bar)" x="740.225" y="66" width="74.439" height="10" fill="#ff885e"/>
-<rect clip-path="url(#bar)" x="816.663" y="66" width="63.337" height="10" fill="#8896aa"/>
+<rect clip-path="url(#bar)" x="0.000" y="66" width="530.588" height="10" fill="#478ee8"/>
+<rect clip-path="url(#bar)" x="532.588" y="66" width="101.841" height="10" fill="#35c8ae"/>
+<rect clip-path="url(#bar)" x="636.429" y="66" width="100.148" height="10" fill="#a78bfa"/>
+<rect clip-path="url(#bar)" x="738.577" y="66" width="73.943" height="10" fill="#ff885e"/>
+<rect clip-path="url(#bar)" x="814.520" y="66" width="65.480" height="10" fill="#8896aa"/>
 <circle cx="5" cy="91" r="5" fill="#478ee8"/>
-<text x="16" y="96" fill="#1f2328" font-size="14">TypeScript  61.3%</text>
-<circle cx="163" cy="91" r="5" fill="#a78bfa"/>
-<text x="174" y="96" fill="#1f2328" font-size="14">Kotlin  11.6%</text>
-<circle cx="281" cy="91" r="5" fill="#35c8ae"/>
-<text x="292" y="96" fill="#1f2328" font-size="14">C#  11.4%</text>
-<circle cx="375" cy="91" r="5" fill="#ff885e"/>
-<text x="386" y="96" fill="#1f2328" font-size="14">Swift  8.5%</text>
-<circle cx="489" cy="91" r="5" fill="#8896aa"/>
-<text x="500" y="96" fill="#1f2328" font-size="14">19 more  7.3%</text>
+<text x="16" y="96" fill="#1f2328" font-size="14">TypeScript  60.8%</text>
+<circle cx="167" cy="91" r="5" fill="#35c8ae"/>
+<text x="178" y="96" fill="#1f2328" font-size="14">C#  11.7%</text>
+<circle cx="261" cy="91" r="5" fill="#a78bfa"/>
+<text x="272" y="96" fill="#1f2328" font-size="14">Kotlin  11.5%</text>
+<circle cx="379" cy="91" r="5" fill="#ff885e"/>
+<text x="390" y="96" fill="#1f2328" font-size="14">Swift  8.5%</text>
+<circle cx="493" cy="91" r="5" fill="#8896aa"/>
+<text x="504" y="96" fill="#1f2328" font-size="14">19 more  7.5%</text>
 </svg>

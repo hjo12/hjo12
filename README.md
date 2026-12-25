@@ -14,7 +14,7 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 <picture>
   <source media="(max-width: 560px)" srcset="assets/overview-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img width="880" src="assets/overview-light.svg" alt="1.6M Source lines · 23 Languages &amp; formats · 27 Repos with code · TypeScript 61.3% · Kotlin 11.6% · C# 11.4% · Swift 8.5% · 19 more 7.3%">
+  <img width="880" src="assets/overview-light.svg" alt="1.6M Source lines · 23 Languages &amp; formats · 28 Repos with code · TypeScript 60.8% · C# 11.7% · Kotlin 11.5% · Swift 8.5% · 19 more 7.5%">
 </picture>
 
 <details>
@@ -22,20 +22,20 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 
 | Language or file type | Lines | Share |
 |---|---:|---:|
-| TypeScript | 985,938 | 61.26% |
-| Kotlin | 186,095 | 11.56% |
-| C# | 183,220 | 11.38% |
-| Swift | 137,401 | 8.54% |
-| CSS | 28,269 | 1.76% |
-| XAML | 27,454 | 1.71% |
-| HTML | 15,610 | 0.97% |
+| TypeScript | 985,938 | 60.85% |
+| C# | 189,240 | 11.68% |
+| Kotlin | 186,095 | 11.48% |
+| Swift | 137,401 | 8.48% |
+| XAML | 32,190 | 1.99% |
+| CSS | 28,269 | 1.74% |
+| HTML | 15,639 | 0.97% |
 | JavaScript | 8,892 | 0.55% |
 | Python | 8,112 | 0.50% |
 | C++ | 7,470 | 0.46% |
 | PowerShell | 6,980 | 0.43% |
 | Go | 4,811 | 0.30% |
 | HCL | 4,064 | 0.25% |
-| Shell | 2,020 | 0.13% |
+| Shell | 2,020 | 0.12% |
 | Arduino | 1,315 | 0.08% |
 | Dockerfile | 1,139 | 0.07% |
 | C | 328 | 0.02% |
@@ -45,7 +45,7 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 | Java | 49 | &lt;0.01% |
 | SQL | 49 | &lt;0.01% |
 | Gradle | 24 | &lt;0.01% |
-| **Total** | **1,609,563** | **100%** |
+| **Total** | **1,620,348** | **100%** |
 
 </details>
 

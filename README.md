@@ -14,7 +14,7 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 <picture>
   <source media="(max-width: 560px)" srcset="assets/overview-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img width="880" src="assets/overview-light.svg" alt="1.7M Source lines · 25 Languages &amp; formats · 31 Repos with code · TypeScript 57.5% · Kotlin 12.8% · C# 12.8% · Swift 9.5% · 21 more 7.4%">
+  <img width="880" src="assets/overview-light.svg" alt="1.7M Source lines · 25 Languages &amp; formats · 31 Repos with code · TypeScript 57.4% · Kotlin 12.8% · C# 12.8% · Swift 9.6% · 21 more 7.4%">
 </picture>
 
 <details>
@@ -22,12 +22,12 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 
 | Language or file type | Lines | Share |
 |---|---:|---:|
-| TypeScript | 987,249 | 57.45% |
-| Kotlin | 220,762 | 12.85% |
-| C# | 219,149 | 12.75% |
-| Swift | 163,585 | 9.52% |
+| TypeScript | 987,317 | 57.41% |
+| Kotlin | 220,779 | 12.84% |
+| C# | 219,326 | 12.75% |
+| Swift | 164,737 | 9.58% |
 | XAML | 35,066 | 2.04% |
-| CSS | 28,269 | 1.65% |
+| CSS | 28,269 | 1.64% |
 | HTML | 15,639 | 0.91% |
 | JavaScript | 8,892 | 0.52% |
 | Python | 8,447 | 0.49% |
@@ -47,7 +47,7 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 | Java | 49 | &lt;0.01% |
 | SQL | 49 | &lt;0.01% |
 | Gradle | 24 | &lt;0.01% |
-| **Total** | **1,718,320** | **100%** |
+| **Total** | **1,719,734** | **100%** |
 
 </details>
 

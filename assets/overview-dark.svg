@@ -8,13 +8,13 @@
 <text x="733.3333333333334" y="25" fill="#f0f6fc" font-size="26" text-anchor="middle" font-weight="bold">31</text>
 <text x="733.3333333333334" y="47" fill="#a5afbc" font-size="14" text-anchor="middle">Repos with code</text>
 <clipPath id="bar"><rect y="66" width="880" height="9" rx="4.5"/></clipPath>
-<rect clip-path="url(#bar)" x="0.000" y="66" width="499.202" height="10" fill="#478ee8"/>
-<rect clip-path="url(#bar)" x="501.202" y="66" width="112.669" height="10" fill="#a78bfa"/>
-<rect clip-path="url(#bar)" x="615.871" y="66" width="111.927" height="10" fill="#35c8ae"/>
-<rect clip-path="url(#bar)" x="729.797" y="66" width="83.381" height="10" fill="#ff885e"/>
-<rect clip-path="url(#bar)" x="815.178" y="66" width="64.822" height="10" fill="#8896aa"/>
+<rect clip-path="url(#bar)" x="0.000" y="66" width="499.572" height="10" fill="#478ee8"/>
+<rect clip-path="url(#bar)" x="501.572" y="66" width="112.387" height="10" fill="#a78bfa"/>
+<rect clip-path="url(#bar)" x="615.959" y="66" width="111.742" height="10" fill="#35c8ae"/>
+<rect clip-path="url(#bar)" x="729.701" y="66" width="83.443" height="10" fill="#ff885e"/>
+<rect clip-path="url(#bar)" x="815.144" y="66" width="64.856" height="10" fill="#8896aa"/>
 <circle cx="5" cy="91" r="5" fill="#478ee8"/>
-<text x="16" y="96" fill="#f0f6fc" font-size="14">TypeScript  57.2%</text>
+<text x="16" y="96" fill="#f0f6fc" font-size="14">TypeScript  57.3%</text>
 <circle cx="167" cy="91" r="5" fill="#a78bfa"/>
 <text x="178" y="96" fill="#f0f6fc" font-size="14">Kotlin  12.9%</text>
 <circle cx="289" cy="91" r="5" fill="#35c8ae"/>

@@ -14,7 +14,7 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 <picture>
   <source media="(max-width: 560px)" srcset="assets/overview-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img width="880" src="assets/overview-light.svg" alt="2.4M Source lines · 26 Languages &amp; formats · 37 Repos with code · TypeScript 47.2% · C# 18.5% · Kotlin 15.3% · Swift 12.9% · 22 more 6.2%">
+  <img width="880" src="assets/overview-light.svg" alt="2.5M Source lines · 26 Languages &amp; formats · 37 Repos with code · TypeScript 47.9% · C# 18.3% · Kotlin 15.2% · Swift 12.3% · 22 more 6.4%">
 </picture>
 
 <details>
@@ -22,33 +22,33 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 
 | Language or file type | Lines | Share |
 |---|---:|---:|
-| TypeScript | 1,128,150 | 47.17% |
-| C# | 441,300 | 18.45% |
-| Kotlin | 365,322 | 15.28% |
-| Swift | 308,011 | 12.88% |
-| XAML | 44,668 | 1.87% |
-| CSS | 36,320 | 1.52% |
-| HTML | 15,775 | 0.66% |
-| JavaScript | 9,882 | 0.41% |
-| Python | 9,595 | 0.40% |
-| PowerShell | 8,424 | 0.35% |
-| C++ | 7,470 | 0.31% |
-| Go | 4,811 | 0.20% |
-| HCL | 4,064 | 0.17% |
-| Shell | 2,835 | 0.12% |
-| Dockerfile | 1,403 | 0.06% |
+| TypeScript | 1,213,490 | 47.89% |
+| C# | 463,706 | 18.30% |
+| Kotlin | 384,092 | 15.16% |
+| Swift | 310,414 | 12.25% |
+| XAML | 45,405 | 1.79% |
+| CSS | 45,229 | 1.78% |
+| HTML | 16,057 | 0.63% |
+| JavaScript | 10,320 | 0.41% |
+| Python | 9,813 | 0.39% |
+| PowerShell | 9,502 | 0.37% |
+| C++ | 7,470 | 0.29% |
+| Go | 5,502 | 0.22% |
+| HCL | 4,064 | 0.16% |
+| Shell | 3,538 | 0.14% |
+| Dockerfile | 1,586 | 0.06% |
 | Arduino | 1,315 | 0.05% |
 | WiX include | 1,050 | 0.04% |
 | C | 328 | 0.01% |
+| WiX source | 225 | &lt;0.01% |
 | DOS Batch | 210 | &lt;0.01% |
 | PHP | 200 | &lt;0.01% |
-| WiX source | 184 | &lt;0.01% |
+| Java | 182 | &lt;0.01% |
 | Gradle | 64 | &lt;0.01% |
 | Protocol Buffers | 60 | &lt;0.01% |
-| Java | 49 | &lt;0.01% |
 | SQL | 49 | &lt;0.01% |
 | diff | 6 | &lt;0.01% |
-| **Total** | **2,391,545** | **100%** |
+| **Total** | **2,533,877** | **100%** |
 
 </details>
 

@@ -8,19 +8,19 @@
 <text x="733.3333333333334" y="25" fill="#1f2328" font-size="26" text-anchor="middle" font-weight="bold">37</text>
 <text x="733.3333333333334" y="47" fill="#59636e" font-size="14" text-anchor="middle">Repos with code</text>
 <clipPath id="bar"><rect y="66" width="880" height="9" rx="4.5"/></clipPath>
-<rect clip-path="url(#bar)" x="0.000" y="66" width="417.606" height="10" fill="#478ee8"/>
-<rect clip-path="url(#bar)" x="419.606" y="66" width="159.578" height="10" fill="#35c8ae"/>
-<rect clip-path="url(#bar)" x="581.185" y="66" width="132.180" height="10" fill="#a78bfa"/>
-<rect clip-path="url(#bar)" x="715.365" y="66" width="106.825" height="10" fill="#ff885e"/>
-<rect clip-path="url(#bar)" x="824.190" y="66" width="55.810" height="10" fill="#8896aa"/>
+<rect clip-path="url(#bar)" x="0.000" y="66" width="417.912" height="10" fill="#478ee8"/>
+<rect clip-path="url(#bar)" x="419.912" y="66" width="159.848" height="10" fill="#35c8ae"/>
+<rect clip-path="url(#bar)" x="581.761" y="66" width="131.735" height="10" fill="#a78bfa"/>
+<rect clip-path="url(#bar)" x="715.496" y="66" width="106.442" height="10" fill="#ff885e"/>
+<rect clip-path="url(#bar)" x="823.938" y="66" width="56.062" height="10" fill="#8896aa"/>
 <circle cx="5" cy="91" r="5" fill="#478ee8"/>
 <text x="16" y="96" fill="#1f2328" font-size="14">TypeScript  47.9%</text>
 <circle cx="167" cy="91" r="5" fill="#35c8ae"/>
 <text x="178" y="96" fill="#1f2328" font-size="14">C#  18.3%</text>
 <circle cx="265" cy="91" r="5" fill="#a78bfa"/>
-<text x="276" y="96" fill="#1f2328" font-size="14">Kotlin  15.2%</text>
-<circle cx="387" cy="91" r="5" fill="#ff885e"/>
-<text x="398" y="96" fill="#1f2328" font-size="14">Swift  12.3%</text>
-<circle cx="505" cy="91" r="5" fill="#8896aa"/>
-<text x="516" y="96" fill="#1f2328" font-size="14">22 more  6.4%</text>
+<text x="276" y="96" fill="#1f2328" font-size="14">Kotlin  15.1%</text>
+<circle cx="383" cy="91" r="5" fill="#ff885e"/>
+<text x="394" y="96" fill="#1f2328" font-size="14">Swift  12.2%</text>
+<circle cx="501" cy="91" r="5" fill="#8896aa"/>
+<text x="512" y="96" fill="#1f2328" font-size="14">22 more  6.4%</text>
 </svg>

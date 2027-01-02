@@ -14,7 +14,7 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 <picture>
   <source media="(max-width: 560px)" srcset="assets/overview-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
-  <img width="880" src="assets/overview-light.svg" alt="2.5M Source lines · 26 Languages &amp; formats · 37 Repos with code · TypeScript 47.9% · C# 18.3% · Kotlin 15.2% · Swift 12.3% · 22 more 6.4%">
+  <img width="880" src="assets/overview-light.svg" alt="2.5M Source lines · 26 Languages &amp; formats · 37 Repos with code · TypeScript 47.9% · C# 18.3% · Kotlin 15.1% · Swift 12.2% · 22 more 6.4%">
 </picture>
 
 <details>
@@ -22,21 +22,21 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 
 | Language or file type | Lines | Share |
 |---|---:|---:|
-| TypeScript | 1,213,490 | 47.89% |
-| C# | 463,706 | 18.30% |
-| Kotlin | 384,092 | 15.16% |
-| Swift | 310,414 | 12.25% |
-| XAML | 45,405 | 1.79% |
-| CSS | 45,229 | 1.78% |
+| TypeScript | 1,219,079 | 47.93% |
+| C# | 466,289 | 18.33% |
+| Kotlin | 384,281 | 15.11% |
+| Swift | 310,498 | 12.21% |
+| XAML | 45,428 | 1.79% |
+| CSS | 45,263 | 1.78% |
 | HTML | 16,057 | 0.63% |
 | JavaScript | 10,320 | 0.41% |
-| Python | 9,813 | 0.39% |
-| PowerShell | 9,502 | 0.37% |
+| Python | 10,312 | 0.41% |
+| PowerShell | 9,657 | 0.38% |
 | C++ | 7,470 | 0.29% |
 | Go | 5,502 | 0.22% |
+| Shell | 4,146 | 0.16% |
 | HCL | 4,064 | 0.16% |
-| Shell | 3,538 | 0.14% |
-| Dockerfile | 1,586 | 0.06% |
+| Dockerfile | 1,606 | 0.06% |
 | Arduino | 1,315 | 0.05% |
 | WiX include | 1,050 | 0.04% |
 | C | 328 | 0.01% |
@@ -44,11 +44,11 @@ I work across backend systems, cross-platform applications, cloud infrastructure
 | DOS Batch | 210 | &lt;0.01% |
 | PHP | 200 | &lt;0.01% |
 | Java | 182 | &lt;0.01% |
-| Gradle | 64 | &lt;0.01% |
+| Gradle | 87 | &lt;0.01% |
 | Protocol Buffers | 60 | &lt;0.01% |
 | SQL | 49 | &lt;0.01% |
 | diff | 6 | &lt;0.01% |
-| **Total** | **2,533,877** | **100%** |
+| **Total** | **2,543,684** | **100%** |
 
 </details>
 
